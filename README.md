@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Shishmani!
 
-- 🎓 I'm a B.Tech 2nd year student at B.P. Poddar Institute of Management and Technology  
-- 💻 I'm currently learning: `Java`, `OOPs`, and `DSA in C`
+- 🎓 I'm  pursuing B-tech from B.P. Poddar Institute of Management and Technology  
+- 💻 I'm currently learning: `Java`, `OOPs`, and `DSA in java`,`Python`
 - 🌱 I'm interested in: `Web Development`, `Problem Solving`, and `Open Source`
 - 🤝 I'm looking to collaborate on: DSA and beginner-friendly projects
 - 📫 How to reach me:  
